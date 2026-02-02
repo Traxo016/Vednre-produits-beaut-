@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bijoux Élégance - Accueil</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fffafc;
+            color: #333;
+        }
+        header {
+            background-color: #cb99c5;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1522336572468-97b06e8ef143');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+        }
+        .hero h1 {
+            font-size: 3em;
+        }
+        .content {
+            padding: 40px;
+            text-align: center;
+        }
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .product {
+            background: #fff;
+            border: 1px solid #eee;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            width: 250px;
+            text-align: center;
+            padding: 15px;
+            transition: transform 0.2s;
+        }
+        .product:hover {
+            transform: scale(1.03);
+        }
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .button {
+            display: inline-block;
+            background: #cb99c5;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>💎 Bijoux Élégance</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="presentation.html">Nos Bijoux</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <h1>Des créations uniques pour briller chaque jour ✨</h1>
+    </section>
+
+    <section class="content">
+        <h2>Notre collection du moment</h2>
+        <div class="products">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1579493936582-bc1c1f3d4e3a" alt="Collier Or">
+                <h3>Collier Or Rosé</h3>
+                <p>Élégance et finesse à votre cou.</p>
+                <p><strong>89,00 €</strong></p>
+                <a href="#" class="button">Ajouter au panier</a>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b" alt="Boucles d'oreilles">
+                <h3>Boucles d’oreilles Perle</h3>
+                <p>Un charme classique et intemporel.</p>
+                <p><strong>59,00 €</strong></p>
+                <a href="#" class="button">Ajouter au panier</a>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1600185365928-3a2ce1f0b8f8" alt="Bracelet Argent">
+                <h3>Bracelet Argent</h3>
+                <p>Un bijou simple et raffiné.</p>
+                <p><strong>49,00 €</strong></p>
+                <a href="#" class="button">Ajouter au panier</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2024 Bijoux Élégance | Tous droits réservés</p>
+        <p>Contact : <strong>contact@bijouxelegance.fr</strong></p>
+    </footer>
+</body>
+</html>
